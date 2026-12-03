@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:47:57Z",
+  "updated_at": "2026-12-03T09:15:50Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -45,81 +45,6 @@
   ],
   "mobile_points": [
     {
-      "date": "Miércoles, 2 de diciembre",
-      "items": [
-        {
-          "city": "Coslada",
-          "address": "Av. De Los Principes De España 45",
-          "times": [
-            "17:15 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. José Ortega y Gasset 100",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Payaso Fofo S/N",
-          "times": [
-            "16:00 - 20:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Alcalá 339",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Paseo de Extremadura 407-409",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Los Astros 5",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Móstoles",
-          "address": "Av. Constitucion,74",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "San Martín de Valdeiglesias",
-          "address": "Carretera de Toledo,",
-          "times": [
-            "17:45 - 20:15"
-          ]
-        }
-      ]
-    },
-    {
       "date": "Jueves, 3 de diciembre",
       "items": [
         {
@@ -131,44 +56,9 @@
         },
         {
           "city": "Madrid",
-          "address": "P.º Castellana, 24",
+          "address": "C. Orense 41-43",
           "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Santa Virgilia Esq.C.Los Arcos",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Caramuel Nº7",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Lopez De Hoyos 132",
-          "times": [
-            "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
+            "9:45 - 14:15"
           ]
         },
         {
@@ -180,9 +70,44 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Orense 41-43",
+          "address": "P.º Castellana, 24",
           "times": [
-            "9:45 - 14:15"
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Lopez De Hoyos 132",
+          "times": [
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Caramuel Nº7",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Santa Virgilia Esq.C.Los Arcos",
+          "times": [
+            "17:00 - 21:00"
           ]
         },
         {
@@ -236,6 +161,20 @@
         },
         {
           "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
           "address": "C. Silvano,77 -",
           "times": [
             "17:00 - 21:00"
@@ -243,7 +182,7 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Marcelo Usera 68-66",
+          "address": "C. Monasterio De Arlanza 20",
           "times": [
             "17:00 - 21:00"
           ]
@@ -257,31 +196,17 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Monasterio De Arlanza 20",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "C. Princesa 61",
           "times": [
             "9:45 - 14:00",
             "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Marcelo Usera 68-66",
+          "times": [
+            "17:00 - 21:00"
           ]
         },
         {
@@ -312,9 +237,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Fuencarral,121",
+          "address": "Pl. Santa Cruz",
           "times": [
-            "16:45 - 21:15"
+            "9:45 - 14:00"
           ]
         },
         {
@@ -326,9 +251,9 @@
         },
         {
           "city": "Madrid",
-          "address": "Pl. Santa Cruz",
+          "address": "C. Fuencarral,121",
           "times": [
-            "9:45 - 14:00"
+            "16:45 - 21:15"
           ]
         },
         {
@@ -521,37 +446,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "P.º Alberto Palacios 18",
+          "address": "C. Martinez De La Riva Esquina C. Peña Gorbea",
           "times": [
             "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Doctor Gomez Ulla 2 Esq Pl. Manuel Becerra",
-          "times": [
-            "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Fernandez De Los Rios 76 Esq. C. Guzman El Bueno",
-          "times": [
-            "16:45 - 21:15"
           ]
         },
         {
@@ -563,9 +460,37 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Martinez De La Riva Esquina C. Peña Gorbea",
+          "address": "C. Fernandez De Los Rios 76 Esq. C. Guzman El Bueno",
+          "times": [
+            "16:45 - 21:15"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Doctor Gomez Ulla 2 Esq Pl. Manuel Becerra",
+          "times": [
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "P.º Alberto Palacios 18",
           "times": [
             "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
           ]
         }
       ]
@@ -578,6 +503,20 @@
           "address": "C. Zamora Esq Av.Las Provincias",
           "times": [
             "17:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Mendez Alvaro 44",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
           ]
         },
         {
@@ -599,20 +538,6 @@
           "address": "C. Riscos De Polanco 3-5",
           "times": [
             "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Mendez Alvaro 44",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
           ]
         },
         {
@@ -650,7 +575,21 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Goya, 68",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.General Ricardos,146-148",
           "times": [
             "17:00 - 21:00"
           ]
@@ -664,7 +603,7 @@
         },
         {
           "city": "Madrid",
-          "address": "C.General Ricardos,146-148",
+          "address": "C. Goya, 68",
           "times": [
             "17:00 - 21:00"
           ]
@@ -674,20 +613,6 @@
           "address": "Av. Monforte De Lemos 107",
           "times": [
             "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
           ]
         },
         {
