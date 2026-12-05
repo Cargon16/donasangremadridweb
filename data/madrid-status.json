@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:32:24Z",
+  "updated_at": "2026-12-05T16:28:23Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -44,90 +44,6 @@
     }
   ],
   "mobile_points": [
-    {
-      "date": "Viernes, 4 de diciembre",
-      "items": [
-        {
-          "city": "Alcorcón",
-          "address": "Avda Libertad",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Alcorcón",
-          "address": "Avda Lisboa,15",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Fuenlabrada",
-          "address": "Av. Pablo Iglesias",
-          "times": [
-            "17:15 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Princesa 61",
-          "times": [
-            "9:45 - 14:00",
-            "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Marcelo Usera 68-66",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Orense 16",
-          "times": [
-            "16:30 - 21:15"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Monasterio De Arlanza 20",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Silvano,77 -",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Pinto",
-          "address": "Av. Pablo Picasso",
-          "times": [
-            "17:00 - 20:45"
-          ]
-        }
-      ]
-    },
     {
       "date": "Sábado, 5 de diciembre",
       "items": [
@@ -342,9 +258,9 @@
       "items": [
         {
           "city": "Madrid",
-          "address": "C. Mendez Alvaro 44",
+          "address": "C. Fernandez De Los Rios 76 Esq. C. Guzman El Bueno",
           "times": [
-            "10:00 - 14:00"
+            "16:45 - 21:15"
           ]
         },
         {
@@ -363,16 +279,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Fernandez De Los Rios 76 Esq. C. Guzman El Bueno",
+          "address": "C. Doctor Gomez Ulla 2 Esq Pl. Manuel Becerra",
           "times": [
-            "16:45 - 21:15"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "P.º Alberto Palacios 18",
-          "times": [
-            "17:00 - 21:00"
+            "16:45 - 21:00"
           ]
         },
         {
@@ -391,9 +300,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Doctor Gomez Ulla 2 Esq Pl. Manuel Becerra",
+          "address": "C. Mendez Alvaro 44",
           "times": [
-            "16:45 - 21:00"
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "P.º Alberto Palacios 18",
+          "times": [
+            "17:00 - 21:00"
           ]
         }
       ]
