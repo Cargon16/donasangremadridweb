@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:54:43Z",
+  "updated_at": "2026-12-08T19:39:10Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -44,60 +44,6 @@
     }
   ],
   "mobile_points": [
-    {
-      "date": "Lunes, 7 de diciembre",
-      "items": [
-        {
-          "city": "Casarrubuelos",
-          "address": "C. Ciudad Real S/N",
-          "times": [
-            "10:15 - 13:30"
-          ]
-        },
-        {
-          "city": "Hoyo de Manzanares",
-          "address": "Pl. de la Caldereta",
-          "times": [
-            "10:15 - 13:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Molinos (Los)",
-          "address": "C. Dalias",
-          "times": [
-            "10:30 - 13:30"
-          ]
-        },
-        {
-          "city": "Quijorna",
-          "address": "Parque de la Nabera,",
-          "times": [
-            "10:30 - 13:30"
-          ]
-        },
-        {
-          "city": "Venturada",
-          "address": "C . Del Puerto De Despeñaperros Esq. Avda De Monterrey",
-          "times": [
-            "10:20 - 13:45"
-          ]
-        },
-        {
-          "city": "Villarejo de Salvanés",
-          "address": "C. San Jose",
-          "times": [
-            "10:30 - 13:30"
-          ]
-        }
-      ]
-    },
     {
       "date": "Martes, 8 de diciembre",
       "items": [
@@ -157,44 +103,9 @@
       "items": [
         {
           "city": "Madrid",
-          "address": "C. Mendez Alvaro 44",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "P.º Alberto Palacios 18",
+          "address": "C. Martinez De La Riva Esquina C. Peña Gorbea",
           "times": [
             "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Doctor Gomez Ulla 2 Esq Pl. Manuel Becerra",
-          "times": [
-            "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Fernandez De Los Rios 76 Esq. C. Guzman El Bueno",
-          "times": [
-            "16:45 - 21:15"
           ]
         },
         {
@@ -206,7 +117,42 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Martinez De La Riva Esquina C. Peña Gorbea",
+          "address": "C. Fernandez De Los Rios 76 Esq. C. Guzman El Bueno",
+          "times": [
+            "16:45 - 21:15"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Doctor Gomez Ulla 2 Esq Pl. Manuel Becerra",
+          "times": [
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Mendez Alvaro 44",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "P.º Alberto Palacios 18",
           "times": [
             "17:00 - 21:00"
           ]
@@ -225,16 +171,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Riscos De Polanco 3-5",
+          "address": "C. Mendez Alvaro 44",
           "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.General Ricardos,146-148",
-          "times": [
-            "17:00 - 21:00"
+            "10:00 - 14:00"
           ]
         },
         {
@@ -246,16 +185,23 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Mendez Alvaro 44",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "10:00 - 14:00"
+            "9:00 - 20:30"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "C.General Ricardos,146-148",
           "times": [
-            "9:00 - 20:30"
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Riscos De Polanco 3-5",
+          "times": [
+            "17:00 - 21:00"
           ]
         },
         {
@@ -293,9 +239,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Pirra",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "16:45 - 21:00"
+            "11:00 - 20:45"
           ]
         },
         {
@@ -303,6 +249,13 @@
           "address": "C. Goya, 68",
           "times": [
             "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Pirra",
+          "times": [
+            "16:45 - 21:00"
           ]
         },
         {
@@ -324,13 +277,6 @@
           "address": "C. Juan Montalvo 3",
           "times": [
             "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
           ]
         },
         {
@@ -362,16 +308,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Principal 16",
           "times": [
-            "11:00 - 20:45"
+            "10:30 - 13:45"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Pirra",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "16:45 - 21:00"
+            "11:00 - 20:45"
           ]
         },
         {
@@ -383,9 +329,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Principal 16",
+          "address": "C. Pirra",
           "times": [
-            "10:30 - 13:45"
+            "16:45 - 21:00"
           ]
         },
         {
