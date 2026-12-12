@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:27:21Z",
+  "updated_at": "2026-12-12T00:40:40Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -44,88 +44,6 @@
     }
   ],
   "mobile_points": [
-    {
-      "date": "Viernes,11 de diciembre",
-      "items": [
-        {
-          "city": "Alcalá de Henares",
-          "address": "Av. Reyes Catolicos N º 26",
-          "times": [
-            "17:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Alcobendas",
-          "address": "P.º Valdelasfuentes, 8",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Colmenar Viejo",
-          "address": "C. Tejero 2",
-          "times": [
-            "17:15 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Goya, 68",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Pirra",
-          "times": [
-            "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Monforte De Lemos 107",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.General Ricardos,146-148",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Rozas de Madrid (Las)",
-          "address": "C. Castilla La Mancha,2",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Villalbilla",
-          "address": "Av. De La Isabela De Braganza",
-          "times": [
-            "17:00 - 20:45"
-          ]
-        }
-      ]
-    },
     {
       "date": "Sábado,12 de diciembre",
       "items": [
@@ -180,9 +98,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Fuencarral,121",
           "times": [
-            "11:00 - 20:45"
+            "16:45 - 21:15"
           ]
         },
         {
@@ -194,9 +112,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Fuencarral,121",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "16:45 - 21:15"
+            "11:00 - 20:45"
           ]
         },
         {
@@ -262,13 +180,6 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "Av. Manuel Fraga Iribarne, 25",
           "times": [
             "17:00 - 21:00"
@@ -283,9 +194,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Embajadores, 86-88",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "17:00 - 21:00"
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Mariano Fortuny 2",
+          "times": [
+            "10:00 - 14:00"
           ]
         },
         {
@@ -297,9 +215,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Mariano Fortuny 2",
+          "address": "C. Embajadores, 86-88",
           "times": [
-            "10:00 - 14:00"
+            "17:00 - 21:00"
           ]
         }
       ]
@@ -384,16 +302,16 @@
       "items": [
         {
           "city": "Alcobendas",
-          "address": "Av. Independencia Frente 15",
+          "address": "Av. Valportillo Frente Konecta",
           "times": [
-            "17:00 - 21:00"
+            "10:00 - 14:00"
           ]
         },
         {
           "city": "Alcobendas",
-          "address": "Av. Valportillo Frente Konecta",
+          "address": "Av. Independencia Frente 15",
           "times": [
-            "10:00 - 14:00"
+            "17:00 - 21:00"
           ]
         },
         {
@@ -466,21 +384,35 @@
         },
         {
           "city": "Madrid",
+          "address": "C. Santa Marta 15",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. Arrroyo del Santo 4-6",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
           "address": "Pl. De Daoiz Y Velarde Por C.Tellez",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Arturo Soria 126",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "P.º Virgen del Puerto 39",
           "times": [
             "17:00 - 21:00"
           ]
@@ -494,30 +426,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "P.º Virgen del Puerto 39",
           "times": [
-            "9:00 - 20:30"
+            "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Arturo Soria 126",
           "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Arrroyo del Santo 4-6",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Santa Marta 15",
-          "times": [
-            "10:00 - 14:00"
+            "17:00 - 21:00"
           ]
         },
         {
@@ -570,16 +488,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Ensanche de Vallecas 106",
-          "times": [
-            "17:00 - 21:00"
+            "9:00 - 20:30"
           ]
         },
         {
@@ -591,9 +502,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "Av. Ensanche de Vallecas 106",
           "times": [
-            "9:00 - 20:30"
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
           ]
         },
         {
@@ -617,16 +535,16 @@
       "items": [
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Fuencarral,121",
           "times": [
-            "11:00 - 20:45"
+            "16:45 - 21:15"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Fuencarral,121",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "16:45 - 21:15"
+            "11:00 - 20:45"
           ]
         },
         {
