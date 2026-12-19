@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:10:10Z",
+  "updated_at": "2026-12-19T13:26:03Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -44,89 +44,6 @@
     }
   ],
   "mobile_points": [
-    {
-      "date": "Viernes,18 de diciembre",
-      "items": [
-        {
-          "city": "Alcalá de Henares",
-          "address": "Cl. Libreros 27 junto Facultad Derecho// Vía Complutense 53",
-          "times": [
-            "17:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Alcobendas",
-          "address": "Av. Camilo Jose Cela 14-16",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Alcorcón",
-          "address": "C. Mayor Esquina C.Sevilla",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Boadilla del Monte",
-          "address": "Gta. Virgen Maria",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Collado Villalba",
-          "address": "C. Batalla De Bailén 7",
-          "times": [
-            "17:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Ensanche de Vallecas 106",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Poblados 103",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Majadahonda",
-          "address": "Pl. De Los Jardinillos, Dr. Calero 17",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Torrejón de la Calzada",
-          "address": "C. Real 23",
-          "times": [
-            "17:15 - 20:35"
-          ]
-        }
-      ]
-    },
     {
       "date": "Sábado,19 de diciembre",
       "items": [
@@ -202,16 +119,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Fuencarral,121",
           "times": [
-            "11:00 - 20:45"
+            "16:45 - 21:15"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Fuencarral,121",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "16:45 - 21:15"
+            "11:00 - 20:45"
           ]
         },
         {
@@ -228,10 +145,9 @@
       "items": [
         {
           "city": "Madrid",
-          "address": "C. Antonio Lopez 59",
+          "address": "C. Guareña 21",
           "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
+            "10:00 - 14:00"
           ]
         },
         {
@@ -285,9 +201,10 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Guareña 21",
+          "address": "C. Antonio Lopez 59",
           "times": [
-            "10:00 - 14:00"
+            "10:00 - 14:00",
+            "17:00 - 21:00"
           ]
         },
         {
@@ -326,20 +243,6 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Mota Del Cuervo, 46",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Donostiarra 20-18",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
             "11:00 - 20:45"
@@ -347,7 +250,14 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Camarena 10",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Julia Garcia Boutan 7",
           "times": [
             "17:00 - 21:00"
           ]
@@ -361,28 +271,35 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Julia Garcia Boutan 7",
+          "address": "C. Camarena 10",
           "times": [
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Ramon de la Serna 24",
+          "address": "C. Arturo Soria 192 Esq C.Matias Turrion",
           "times": [
             "10:00 - 14:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Arturo Soria 192 Esq C.Matias Turrion",
+          "address": "Av. Donostiarra 20-18",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Mota Del Cuervo, 46",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Ramon de la Serna 24",
           "times": [
             "10:00 - 14:00"
           ]
@@ -401,44 +318,28 @@
       "items": [
         {
           "city": "Madrid",
-          "address": "Av. Monforte De Lemos 107",
+          "address": "C. Ascao 30",
           "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Palas Del Rey 18-20",
-          "times": [
-            "10:00 - 14:00",
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Embajadores 161",
+          "address": "C. Rios Rosas 53",
           "times": [
-            "10:00 - 14:00",
+            "16:45 - 21:15"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Oca 79",
+          "times": [
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Entrevias Esq C. La Mancha",
+          "address": "Gta. Sandro Pertini",
           "times": [
             "17:00 - 21:00"
           ]
@@ -452,30 +353,46 @@
         },
         {
           "city": "Madrid",
-          "address": "Gta. Sandro Pertini",
+          "address": "C. Juan Montalvo 3",
           "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Embajadores 161",
+          "times": [
+            "10:00 - 14:00",
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Oca 79",
+          "address": "C. Palas Del Rey 18-20",
           "times": [
+            "10:00 - 14:00",
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Ascao 30",
+          "address": "Av. Monforte De Lemos 107",
           "times": [
-            "17:00 - 21:00"
+            "10:00 - 14:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Rios Rosas 53",
+          "address": "Av. Entrevias Esq C. La Mancha",
           "times": [
-            "16:45 - 21:15"
+            "17:00 - 21:00"
           ]
         }
       ]
