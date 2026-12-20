@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:44:45Z",
+  "updated_at": "2026-12-20T13:36:21Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -45,54 +45,6 @@
   ],
   "mobile_points": [
     {
-      "date": "Sábado,19 de diciembre",
-      "items": [
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Fuencarral,121",
-          "times": [
-            "16:45 - 21:15"
-          ]
-        },
-        {
-          "city": "Pedrezuela",
-          "address": "P.º De La Ermita",
-          "times": [
-            "10:15 - 13:45"
-          ]
-        },
-        {
-          "city": "Pinto",
-          "address": "Av. Pintor Antonio Lopez",
-          "times": [
-            "10:00 - 13:45",
-            "17:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Torrelodones",
-          "address": "Av. Fontanilla 1",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Villanueva de la Cañada",
-          "address": "C. Cristo 27",
-          "times": [
-            "10:15 - 13:45"
-          ]
-        }
-      ]
-    },
-    {
       "date": "Domingo,20 de diciembre",
       "items": [
         {
@@ -119,16 +71,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Fuencarral,121",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "16:45 - 21:15"
+            "11:00 - 20:45"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Fuencarral,121",
           "times": [
-            "11:00 - 20:45"
+            "16:45 - 21:15"
           ]
         },
         {
@@ -145,9 +97,9 @@
       "items": [
         {
           "city": "Madrid",
-          "address": "C. Guareña 21",
+          "address": "C. Antonio Machado 33",
           "times": [
-            "10:00 - 14:00"
+            "17:00 - 21:00"
           ]
         },
         {
@@ -160,13 +112,6 @@
         {
           "city": "Madrid",
           "address": "C. Fuente Del Tiro frente nº23",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Antonio Machado 33",
           "times": [
             "17:00 - 21:00"
           ]
@@ -208,6 +153,13 @@
           ]
         },
         {
+          "city": "Madrid",
+          "address": "C. Guareña 21",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
           "city": "San Sebastián de los Reyes",
           "address": "Av. De la Sierra 2",
           "times": [
@@ -243,28 +195,21 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Arturo Soria 192 Esq C.Matias Turrion",
           "times": [
-            "11:00 - 20:45"
+            "10:00 - 14:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Julia Garcia Boutan 7",
+          "address": "C. Mota Del Cuervo, 46",
           "times": [
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Islas Cíes,9",
+          "address": "Av. Donostiarra 20-18",
           "times": [
             "17:00 - 21:00"
           ]
@@ -278,23 +223,30 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Arturo Soria 192 Esq C.Matias Turrion",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Donostiarra 20-18",
+          "address": "C. Islas Cíes,9",
           "times": [
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Mota Del Cuervo, 46",
+          "address": "C. Julia Garcia Boutan 7",
           "times": [
             "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
           ]
         },
         {
@@ -318,9 +270,9 @@
       "items": [
         {
           "city": "Madrid",
-          "address": "C. Ascao 30",
+          "address": "Av. Monforte De Lemos 107",
           "times": [
-            "17:00 - 21:00"
+            "10:00 - 14:00"
           ]
         },
         {
@@ -328,6 +280,13 @@
           "address": "C. Rios Rosas 53",
           "times": [
             "16:45 - 21:15"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Ascao 30",
+          "times": [
+            "17:00 - 21:00"
           ]
         },
         {
@@ -379,13 +338,6 @@
           "times": [
             "10:00 - 14:00",
             "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Monforte De Lemos 107",
-          "times": [
-            "10:00 - 14:00"
           ]
         },
         {
