@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:59:51Z",
+  "updated_at": "2026-12-22T15:09:31Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -45,89 +45,6 @@
   ],
   "mobile_points": [
     {
-      "date": "Lunes,21 de diciembre",
-      "items": [
-        {
-          "city": "Madrid",
-          "address": "C. Antonio Lopez 59",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Guareña 21",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Poeta Joan Maragall 18",
-          "times": [
-            "16:45 - 21:15"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Fuente Del Tiro frente nº23",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Antonio Machado 33",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "P.º Extremadura,150",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Principe Carlos,40",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "San Sebastián de los Reyes",
-          "address": "Av. De la Sierra 2",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Torrejón de Ardoz",
-          "address": "Pl. España Junto Renfe",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        }
-      ]
-    },
-    {
       "date": "Martes,22 de diciembre",
       "items": [
         {
@@ -147,9 +64,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Ramon de la Serna 24",
           "times": [
-            "11:00 - 20:45"
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Arturo Soria 192 Esq C.Matias Turrion",
+          "times": [
+            "10:00 - 14:00"
           ]
         },
         {
@@ -196,16 +120,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Ramon de la Serna 24",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Arturo Soria 192 Esq C.Matias Turrion",
-          "times": [
-            "10:00 - 14:00"
+            "11:00 - 20:45"
           ]
         },
         {
@@ -220,13 +137,6 @@
     {
       "date": "Miércoles,23 de diciembre",
       "items": [
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
         {
           "city": "Madrid",
           "address": "C. Rios Rosas 53",
@@ -267,6 +177,13 @@
           "address": "C. Juan Montalvo 3",
           "times": [
             "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
           ]
         },
         {
