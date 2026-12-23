@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:09:31Z",
+  "updated_at": "2026-12-23T15:00:18Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -45,70 +45,29 @@
   ],
   "mobile_points": [
     {
-      "date": "Martes,22 de diciembre",
+      "date": "Miércoles,23 de diciembre",
       "items": [
         {
-          "city": "Alcalá de Henares",
-          "address": "C. Jose Mªpereda,13",
+          "city": "Madrid",
+          "address": "C. Palas Del Rey 18-20",
           "times": [
-            "10:00 - 13:45",
-            "17:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Alcobendas",
-          "address": "C. Constitucion 74",
-          "times": [
+            "10:00 - 14:00",
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Ramon de la Serna 24",
+          "address": "C. Embajadores 161",
           "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Arturo Soria 192 Esq C.Matias Turrion",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Mota Del Cuervo, 46",
-          "times": [
+            "10:00 - 14:00",
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "Av. Donostiarra 20-18",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Camarena 10",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Islas Cíes,9",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Julia Garcia Boutan 7",
-          "times": [
-            "17:00 - 21:00"
+            "11:00 - 20:45"
           ]
         },
         {
@@ -120,47 +79,7 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Torrejón de Ardoz",
-          "address": "Pl. España Junto Renfe",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "Miércoles,23 de diciembre",
-      "items": [
-        {
-          "city": "Madrid",
-          "address": "C. Rios Rosas 53",
-          "times": [
-            "16:45 - 21:15"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Ascao 30",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Oca 79",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Gta. Sandro Pertini",
+          "address": "Av. Entrevias Esq C. La Mancha",
           "times": [
             "17:00 - 21:00"
           ]
@@ -174,32 +93,30 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "Gta. Sandro Pertini",
           "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Embajadores 161",
-          "times": [
-            "10:00 - 14:00",
             "17:00 - 21:00"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Palas Del Rey 18-20",
+          "address": "C. Oca 79",
           "times": [
-            "10:00 - 14:00",
             "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Ascao 30",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Rios Rosas 53",
+          "times": [
+            "16:45 - 21:15"
           ]
         },
         {
@@ -207,13 +124,6 @@
           "address": "Av. Monforte De Lemos 107",
           "times": [
             "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Entrevias Esq C. La Mancha",
-          "times": [
-            "17:00 - 21:00"
           ]
         }
       ]
@@ -230,16 +140,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "11:00 - 20:45"
+            "9:00 - 14:30"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "9:00 - 20:30"
+            "11:00 - 14:45"
           ]
         },
         {
@@ -310,13 +220,6 @@
       "date": "Domingo,27 de diciembre",
       "items": [
         {
-          "city": "Camarma de Esteruelas",
-          "address": "Pl. Del Paseo S/N",
-          "times": [
-            "10:15 - 13:45"
-          ]
-        },
-        {
           "city": "Escorial (El)",
           "address": "Pl. De España",
           "times": [
@@ -325,16 +228,17 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Fuencarral,121",
           "times": [
-            "11:00 - 20:45"
+            "09:45 - 14:15",
+            "16:45 - 21:15"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C. Fuencarral,121",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "16:45 - 21:15"
+            "11:00 - 20:45"
           ]
         },
         {
@@ -356,6 +260,393 @@
           "address": "P.º De Los Pozos",
           "times": [
             "10:00 - 13:45"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "Lunes,28 de diciembre",
+      "items": [
+        {
+          "city": "Alcalá de Henares",
+          "address": "Av. Miguel Unamuno Frente 3",
+          "times": [
+            "17:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Rioja esq. C.Corbeta",
+          "times": [
+            "10:00 - 14:00",
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. Hermanos García Noblejas 1",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Pl. Republica Dominicana Esq C.Principe De Vergara 266",
+          "times": [
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. Guadalajara 2.",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Maria De Maeztu 116",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Manizales",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Cerro Minguete esq. C. Ventisquero de la Condesa",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Rivas-Vaciamadrid",
+          "address": "Av. Aurelio Álvarez 4",
+          "times": [
+            "10:15 - 13:45",
+            "17:15 - 20:45"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "Martes,29 de diciembre",
+      "items": [
+        {
+          "city": "Colmenar del Arroyo",
+          "address": "Av. De la Constitución",
+          "times": [
+            "17:30 - 20:30"
+          ]
+        },
+        {
+          "city": "Fuenlabrada",
+          "address": "C. Hungria, 8.",
+          "times": [
+            "17:15 - 20:40"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. De La Peseta,68",
+          "times": [
+            "10:00 - 14:00",
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Cam. Viejo Leganes 138",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Pl. Republica Dominicana Esq C.Principe De Vergara 266",
+          "times": [
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Berrocal 5",
+          "times": [
+            "10:00 - 14:00",
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Condado de Treviño esq. Av. de San Luis",
+          "times": [
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Torrejón de Ardoz",
+          "address": "C. Amoniaco 20C",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Tres Cantos",
+          "address": "Av. Colmenar Viejo Esq. C.Maliciosa",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "Miércoles,30 de diciembre",
+      "items": [
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Francos Rodriguez 64",
+          "times": [
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Golondrina Esquina Av. del Talgo",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Ferrocarril, 7",
+          "times": [
+            "10:00 - 14:00",
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. De Bruselas Esq. Pza Venecia",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Navalcarnero",
+          "address": "C. Labrador 26",
+          "times": [
+            "17:15 - 20:45"
+          ]
+        },
+        {
+          "city": "Nuevo Baztán",
+          "address": "C. 10, 25",
+          "times": [
+            "17:15 - 20:30"
+          ]
+        },
+        {
+          "city": "Rozas de Madrid (Las)",
+          "address": "Pl. Del Ferrocarril,",
+          "times": [
+            "10:00 - 14:00",
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Tres Cantos",
+          "address": "Av. Colmenar Viejo Esq. C.Maliciosa",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Valdemoro",
+          "address": "Av. De Andalucia 22",
+          "times": [
+            "17:00 - 20:45"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "Jueves,31 de diciembre",
+      "items": [
+        {
+          "city": "Guadarrama",
+          "address": "Pl. Ayuntamiento",
+          "times": [
+            "10:15 - 13:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 14:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 14:45"
+          ]
+        },
+        {
+          "city": "Tres Cantos",
+          "address": "Av. Colmenar Viejo Esq. C.Maliciosa",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Valdemorillo",
+          "address": "C. Ramon Gamonal,",
+          "times": [
+            "10:15 - 13:45"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "Sábado, 2 de enero",
+      "items": [
+        {
+          "city": "Cercedilla",
+          "address": "Av. Sierra Guadarrama 10-12",
+          "times": [
+            "10:00 - 13:45"
+          ]
+        },
+        {
+          "city": "Colmenarejo",
+          "address": "Pl. Constitución",
+          "times": [
+            "10:15 - 13:45"
+          ]
+        },
+        {
+          "city": "Loeches",
+          "address": "Pl. De La Villa",
+          "times": [
+            "10:00 - 13:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Fuencarral,121",
+          "times": [
+            "16:45 - 21:15"
+          ]
+        },
+        {
+          "city": "Rivas-Vaciamadrid",
+          "address": "C. Fundicion S/N",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Villalbilla",
+          "address": "M233 Ctra De Mondejar",
+          "times": [
+            "10:00 - 13:45"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "Domingo, 3 de enero",
+      "items": [
+        {
+          "city": "Madrid",
+          "address": "C. Orense 16",
+          "times": [
+            "9:30 - 14:15"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Fuencarral,121",
+          "times": [
+            "16:45 - 21:15"
+          ]
+        },
+        {
+          "city": "Pozuelo de Alarcón",
+          "address": "Av. De Europa, 6 - 8",
+          "times": [
+            "9:45 - 14:00",
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "San Lorenzo de El Escorial",
+          "address": "C. Montes Del Fraile Esq. C.Pozas",
+          "times": [
+            "10:15 - 13:30"
           ]
         }
       ]
