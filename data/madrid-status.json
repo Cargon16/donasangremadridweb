@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:00:18Z",
+  "updated_at": "2026-12-24T14:58:07Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -45,90 +45,6 @@
   ],
   "mobile_points": [
     {
-      "date": "Miércoles,23 de diciembre",
-      "items": [
-        {
-          "city": "Madrid",
-          "address": "C. Palas Del Rey 18-20",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Embajadores 161",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Entrevias Esq C. La Mancha",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Orense 16",
-          "times": [
-            "16:30 - 21:15"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Gta. Sandro Pertini",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Oca 79",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Ascao 30",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Rios Rosas 53",
-          "times": [
-            "16:45 - 21:15"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Monforte De Lemos 107",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        }
-      ]
-    },
-    {
       "date": "Jueves,24 de diciembre",
       "items": [
         {
@@ -140,16 +56,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "9:00 - 14:30"
+            "11:00 - 14:45"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "11:00 - 14:45"
+            "9:00 - 14:30"
           ]
         },
         {
@@ -276,35 +192,6 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Rioja esq. C.Corbeta",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. Hermanos García Noblejas 1",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "Pl. Republica Dominicana Esq C.Principe De Vergara 266",
           "times": [
             "16:45 - 21:00"
@@ -312,14 +199,7 @@
         },
         {
           "city": "Madrid",
-          "address": "Av. Guadalajara 2.",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Maria De Maeztu 116",
+          "address": "C. Cerro Minguete esq. C. Ventisquero de la Condesa",
           "times": [
             "17:00 - 21:00"
           ]
@@ -333,9 +213,45 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Cerro Minguete esq. C. Ventisquero de la Condesa",
+          "address": "C. Maria De Maeztu 116",
           "times": [
             "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. Hermanos García Noblejas 1",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Rioja esq. C.Corbeta",
+          "times": [
+            "10:00 - 14:00",
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. Guadalajara 2.",
+          "times": [
+            "10:00 - 14:00"
           ]
         },
         {
@@ -367,14 +283,6 @@
         },
         {
           "city": "Madrid",
-          "address": "Av. De La Peseta,68",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "Cam. Viejo Leganes 138",
           "times": [
             "17:00 - 21:00"
@@ -389,9 +297,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "C. Condado de Treviño esq. Av. de San Luis",
           "times": [
-            "9:00 - 20:30"
+            "16:45 - 21:00"
           ]
         },
         {
@@ -411,9 +319,17 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Condado de Treviño esq. Av. de San Luis",
+          "address": "Av. De La Peseta,68",
           "times": [
-            "16:45 - 21:00"
+            "10:00 - 14:00",
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
           ]
         },
         {
