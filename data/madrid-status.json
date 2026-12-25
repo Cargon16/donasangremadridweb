@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:58:07Z",
+  "updated_at": "2026-12-25T14:57:21Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -44,46 +44,6 @@
     }
   ],
   "mobile_points": [
-    {
-      "date": "Jueves,24 de diciembre",
-      "items": [
-        {
-          "city": "Getafe",
-          "address": "Pl. España",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 14:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 14:30"
-          ]
-        },
-        {
-          "city": "Majadahonda",
-          "address": "Pl. De Los Jardinillos, Dr. Calero 17",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Paracuellos de Jarama",
-          "address": "Av. Juan Pablo II P.º De Las Camelias",
-          "times": [
-            "10:00 - 13:45"
-          ]
-        }
-      ]
-    },
     {
       "date": "Sábado,26 de diciembre",
       "items": [
@@ -192,9 +152,9 @@
         },
         {
           "city": "Madrid",
-          "address": "Pl. Republica Dominicana Esq C.Principe De Vergara 266",
+          "address": "Av. Guadalajara 2.",
           "times": [
-            "16:45 - 21:00"
+            "10:00 - 14:00"
           ]
         },
         {
@@ -216,6 +176,13 @@
           "address": "C. Maria De Maeztu 116",
           "times": [
             "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Pl. Republica Dominicana Esq C.Principe De Vergara 266",
+          "times": [
+            "16:45 - 21:00"
           ]
         },
         {
@@ -248,13 +215,6 @@
           ]
         },
         {
-          "city": "Madrid",
-          "address": "Av. Guadalajara 2.",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
           "city": "Rivas-Vaciamadrid",
           "address": "Av. Aurelio Álvarez 4",
           "times": [
@@ -283,8 +243,30 @@
         },
         {
           "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
           "address": "Cam. Viejo Leganes 138",
           "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. De La Peseta,68",
+          "times": [
+            "10:00 - 14:00",
             "17:00 - 21:00"
           ]
         },
@@ -304,32 +286,10 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "C. Berrocal 5",
           "times": [
             "10:00 - 14:00",
             "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. De La Peseta,68",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
           ]
         },
         {
@@ -353,9 +313,9 @@
       "items": [
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "Av. De Bruselas Esq. Pza Venecia",
           "times": [
-            "9:00 - 20:30"
+            "10:00 - 14:00"
           ]
         },
         {
@@ -363,20 +323,6 @@
           "address": "C. Francos Rodriguez 64",
           "times": [
             "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Golondrina Esquina Av. del Talgo",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
           ]
         },
         {
@@ -389,9 +335,23 @@
         },
         {
           "city": "Madrid",
-          "address": "Av. De Bruselas Esq. Pza Venecia",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "10:00 - 14:00"
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Golondrina Esquina Av. del Talgo",
+          "times": [
+            "17:00 - 21:00"
           ]
         },
         {
@@ -444,16 +404,16 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "9:00 - 14:30"
+            "11:00 - 14:45"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "11:00 - 14:45"
+            "9:00 - 14:30"
           ]
         },
         {
