@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:20:19Z",
+  "updated_at": "2026-12-27T14:42:37Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -45,54 +45,6 @@
   ],
   "mobile_points": [
     {
-      "date": "Sábado,26 de diciembre",
-      "items": [
-        {
-          "city": "Brunete",
-          "address": "C. Caridad",
-          "times": [
-            "10:15 - 13:45"
-          ]
-        },
-        {
-          "city": "Galapagar",
-          "address": "C. Guadarrama 127",
-          "times": [
-            "10:15 - 13:45",
-            "17:15 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Fuencarral,121",
-          "times": [
-            "16:45 - 21:15"
-          ]
-        },
-        {
-          "city": "Navas Del Rey",
-          "address": "Pl. España",
-          "times": [
-            "10:30 - 13:15"
-          ]
-        },
-        {
-          "city": "Pozuelo de Alarcón",
-          "address": "Av. De Europa, 6 - 8",
-          "times": [
-            "16:45 - 21:00"
-          ]
-        }
-      ]
-    },
-    {
       "date": "Domingo,27 de diciembre",
       "items": [
         {
@@ -104,17 +56,17 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Fuencarral,121",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "09:45 - 14:15",
-            "16:45 - 21:15"
+            "11:00 - 20:45"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Fuencarral,121",
           "times": [
-            "11:00 - 20:45"
+            "09:45 - 14:15",
+            "16:45 - 21:15"
           ]
         },
         {
@@ -152,13 +104,6 @@
         },
         {
           "city": "Madrid",
-          "address": "Av. Guadalajara 2.",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "C. Cerro Minguete esq. C. Ventisquero de la Condesa",
           "times": [
             "17:00 - 21:00"
@@ -187,13 +132,6 @@
         },
         {
           "city": "Madrid",
-          "address": "Av. Hermanos García Noblejas 1",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "C. Juan Montalvo 3",
           "times": [
             "9:00 - 20:30"
@@ -211,6 +149,20 @@
           "address": "C. Rioja esq. C.Corbeta",
           "times": [
             "10:00 - 14:00",
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. Guadalajara 2.",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Av. Hermanos García Noblejas 1",
+          "times": [
             "17:00 - 21:00"
           ]
         },
@@ -243,9 +195,10 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
+          "address": "C. Berrocal 5",
           "times": [
-            "9:00 - 20:30"
+            "10:00 - 14:00",
+            "17:00 - 21:00"
           ]
         },
         {
@@ -257,9 +210,9 @@
         },
         {
           "city": "Madrid",
-          "address": "Cam. Viejo Leganes 138",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "17:00 - 21:00"
+            "9:00 - 20:30"
           ]
         },
         {
@@ -272,13 +225,6 @@
         },
         {
           "city": "Madrid",
-          "address": "Pl. Republica Dominicana Esq C.Principe De Vergara 266",
-          "times": [
-            "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "C. Condado de Treviño esq. Av. de San Luis",
           "times": [
             "16:45 - 21:00"
@@ -286,9 +232,15 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Berrocal 5",
+          "address": "Pl. Republica Dominicana Esq C.Principe De Vergara 266",
           "times": [
-            "10:00 - 14:00",
+            "16:45 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Cam. Viejo Leganes 138",
+          "times": [
             "17:00 - 21:00"
           ]
         },
@@ -327,17 +279,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Ferrocarril, 7",
+          "address": "C. Golondrina Esquina Av. del Talgo",
           "times": [
-            "10:00 - 14:00",
             "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
           ]
         },
         {
@@ -349,9 +293,17 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Golondrina Esquina Av. del Talgo",
+          "address": "C. Ferrocarril, 7",
           "times": [
+            "10:00 - 14:00",
             "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
           ]
         },
         {
