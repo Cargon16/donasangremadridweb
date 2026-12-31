@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:24:04Z",
+  "updated_at": "2026-12-31T15:32:04Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -44,90 +44,6 @@
     }
   ],
   "mobile_points": [
-    {
-      "date": "Miércoles,30 de diciembre",
-      "items": [
-        {
-          "city": "Madrid",
-          "address": "C. Ferrocarril, 7",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Golondrina Esquina Av. del Talgo",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Francos Rodriguez 64",
-          "times": [
-            "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. De Bruselas Esq. Pza Venecia",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Navalcarnero",
-          "address": "C. Labrador 26",
-          "times": [
-            "17:15 - 20:45"
-          ]
-        },
-        {
-          "city": "Nuevo Baztán",
-          "address": "C. 10, 25",
-          "times": [
-            "17:15 - 20:30"
-          ]
-        },
-        {
-          "city": "Rozas de Madrid (Las)",
-          "address": "Pl. Del Ferrocarril,",
-          "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Tres Cantos",
-          "address": "Av. Colmenar Viejo Esq. C.Maliciosa",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Valdemoro",
-          "address": "Av. De Andalucia 22",
-          "times": [
-            "17:00 - 20:45"
-          ]
-        }
-      ]
-    },
     {
       "date": "Jueves,31 de diciembre",
       "items": [
@@ -275,31 +191,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Martinez De La Riva Esquina C. Peña Gorbea",
+          "address": "C. Doctor Esquerdo 140",
           "times": [
-            "10:00 - 14:00",
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 20:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "P.º Alberto Palacios 18",
-          "times": [
-            "17:00 - 21:00"
+            "10:00 - 14:00"
           ]
         },
         {
@@ -311,9 +205,31 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Doctor Esquerdo 140",
+          "address": "P.º Alberto Palacios 18",
           "times": [
-            "10:00 - 14:00"
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Juan Montalvo 3",
+          "times": [
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "times": [
+            "11:00 - 20:45"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Martinez De La Riva Esquina C. Peña Gorbea",
+          "times": [
+            "10:00 - 14:00",
+            "17:00 - 21:00"
           ]
         },
         {
@@ -387,14 +303,6 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Orense 16",
-          "times": [
-            "9:30 - 14:15",
-            "16:30 - 21:15"
-          ]
-        },
-        {
-          "city": "Madrid",
           "address": "C. Fuencarral,121",
           "times": [
             "9:45 - 14:15"
@@ -405,6 +313,14 @@
           "address": "C. Silvano,77",
           "times": [
             "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Orense 16",
+          "times": [
+            "9:30 - 14:15",
+            "16:30 - 21:15"
           ]
         },
         {
