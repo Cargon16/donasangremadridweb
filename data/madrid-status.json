@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:32:04Z",
+  "updated_at": "2027-01-01T15:56:23Z",
   "source": "https://www.donarsangre.org/",
   "levels": [
     {
@@ -44,46 +44,6 @@
     }
   ],
   "mobile_points": [
-    {
-      "date": "Jueves,31 de diciembre",
-      "items": [
-        {
-          "city": "Guadarrama",
-          "address": "Calle de la Iglesia",
-          "times": [
-            "10:15 - 13:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
-          "times": [
-            "11:00 - 14:45"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 14:30"
-          ]
-        },
-        {
-          "city": "Tres Cantos",
-          "address": "Av. Colmenar Viejo Esq. C.Maliciosa",
-          "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Valdemorillo",
-          "address": "C. Ramon Gamonal,",
-          "times": [
-            "10:15 - 13:45"
-          ]
-        }
-      ]
-    },
     {
       "date": "Sábado, 2 de enero",
       "items": [
@@ -191,30 +151,10 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Doctor Esquerdo 140",
+          "address": "C. Martinez De La Riva Esquina C. Peña Gorbea",
           "times": [
-            "10:00 - 14:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Pl. Manuel Becerra",
-          "times": [
+            "10:00 - 14:00",
             "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "P.º Alberto Palacios 18",
-          "times": [
-            "17:00 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
           ]
         },
         {
@@ -226,10 +166,30 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Martinez De La Riva Esquina C. Peña Gorbea",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "10:00 - 14:00",
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "P.º Alberto Palacios 18",
+          "times": [
             "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "Pl. Manuel Becerra",
+          "times": [
+            "17:00 - 21:00"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Doctor Esquerdo 140",
+          "times": [
+            "10:00 - 14:00"
           ]
         },
         {
@@ -289,6 +249,13 @@
         },
         {
           "city": "Madrid",
+          "address": "Av. De La Peseta,68",
+          "times": [
+            "10:00 - 14:00"
+          ]
+        },
+        {
+          "city": "Madrid",
           "address": "C. Juan Montalvo 3",
           "times": [
             "9:00 - 20:30"
@@ -321,13 +288,6 @@
           "times": [
             "9:30 - 14:15",
             "16:30 - 21:15"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "Av. De La Peseta,68",
-          "times": [
-            "10:00 - 14:00"
           ]
         },
         {
@@ -395,9 +355,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Oliva De Plasencia,2-4",
           "times": [
-            "11:00 - 20:45"
+            "17:00 - 21:00"
           ]
         },
         {
@@ -409,9 +369,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Oliva De Plasencia,2-4",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "17:00 - 21:00"
+            "11:00 - 20:45"
           ]
         },
         {
@@ -464,16 +424,9 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Princesa 61",
+          "address": "C. Goya, 68",
           "times": [
-            "16:45 - 21:00"
-          ]
-        },
-        {
-          "city": "Madrid",
-          "address": "C. Juan Montalvo 3",
-          "times": [
-            "9:00 - 20:30"
+            "10:00 - 14:00"
           ]
         },
         {
@@ -486,16 +439,23 @@
         },
         {
           "city": "Madrid",
-          "address": "C. Goya, 68",
+          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
           "times": [
-            "10:00 - 14:00"
+            "11:00 - 20:45"
           ]
         },
         {
           "city": "Madrid",
-          "address": "C.Gran Vía esquina C. Montera, Red de San Luis",
+          "address": "C. Juan Montalvo 3",
           "times": [
-            "11:00 - 20:45"
+            "9:00 - 20:30"
+          ]
+        },
+        {
+          "city": "Madrid",
+          "address": "C. Princesa 61",
+          "times": [
+            "16:45 - 21:00"
           ]
         },
         {
